@@ -4,7 +4,7 @@
   --btn-dark: #1e1f29;
   --border-color: #e4e6eb;
   --text-muted: #788292;
-  --bg-light-grey: #eef2f5;
+  --bg-light-grey: #d5dee6;
   --main-red-hover: #b80020;
 }
 
@@ -416,5 +416,34 @@
 .hot-deal-img img {
   max-width: 100%;
   height: auto;
+  object-fit: contain;
+}
+
+.custom-nav-btn {
+  width: 35px;
+  height: 35px;
+  background-color: transparent;
+  border: 1px solid var(--main-red);
+  color: var(--main-red);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.custom-nav-btn:hover {
+  background-color: var(--main-red);
+  color: #ffffff;
+}
+
+.small-product-img {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.small-product-img img {
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
 }

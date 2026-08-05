@@ -6,6 +6,8 @@ import Cards from "./Cards.jsx";
 import Products from "./Products.jsx";
 import Timers from "./Timers.jsx";
 import Productstwo from "./Productstwo.jsx";
+import Contents from "./contents.jsx";
+import Footer from "./Footer.jsx";
 
 function App() {
   return (
@@ -18,6 +20,8 @@ function App() {
       <Timers />
       <Products />
       <Productstwo />
+      <Contents />
+      <Footer />
     </>
   );
 }

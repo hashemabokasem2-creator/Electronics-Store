@@ -22,13 +22,13 @@ function Productstwo() {
               <div className="d-flex gap-2">
                 <button
                   type="button"
-                  className="custom-nav-btn custom-prev-btn rounded-circle d-flex align-items-center justify-content-center"
+                  className="custom-nav-btn custom-prev-btn-one rounded-circle d-flex align-items-center justify-content-center"
                 >
                   <BsChevronLeft />
                 </button>
                 <button
                   type="button"
-                  className="custom-nav-btn custom-next-btn rounded-circle d-flex align-items-center justify-content-center"
+                  className="custom-nav-btn custom-next-btn-one rounded-circle d-flex align-items-center justify-content-center"
                 >
                   <BsChevronRight />
                 </button>
@@ -37,8 +37,8 @@ function Productstwo() {
             <Swiper
               modules={[Navigation, Autoplay]}
               navigation={{
-                prevEl: ".custom-prev-btn",
-                nextEl: ".custom-next-btn",
+                prevEl: ".custom-prev-btn-one",
+                nextEl: ".custom-next-btn-one",
               }}
               autoplay={{
                 delay: 3000,
@@ -178,13 +178,13 @@ function Productstwo() {
               <div className="d-flex gap-2">
                 <button
                   type="button"
-                  className="custom-nav-btn custom-prev-btn rounded-circle d-flex align-items-center justify-content-center"
+                  className="custom-nav-btn custom-prev-btn-two rounded-circle d-flex align-items-center justify-content-center"
                 >
                   <BsChevronLeft />
                 </button>
                 <button
                   type="button"
-                  className="custom-nav-btn custom-next-btn rounded-circle d-flex align-items-center justify-content-center"
+                  className="custom-nav-btn custom-next-btn-two rounded-circle d-flex align-items-center justify-content-center"
                 >
                   <BsChevronRight />
                 </button>
@@ -193,8 +193,8 @@ function Productstwo() {
             <Swiper
               modules={[Navigation, Autoplay]}
               navigation={{
-                prevEl: ".custom-prev-btn",
-                nextEl: ".custom-next-btn",
+                prevEl: ".custom-prev-btn-two",
+                nextEl: ".custom-next-btn-two",
               }}
               autoplay={{
                 delay: 3000,
@@ -334,13 +334,13 @@ function Productstwo() {
               <div className="d-flex gap-2">
                 <button
                   type="button"
-                  className="custom-nav-btn custom-prev-btn rounded-circle d-flex align-items-center justify-content-center"
+                  className="custom-nav-btn custom-prev-btn-thre rounded-circle d-flex align-items-center justify-content-center"
                 >
                   <BsChevronLeft />
                 </button>
                 <button
                   type="button"
-                  className="custom-nav-btn custom-next-btn rounded-circle d-flex align-items-center justify-content-center"
+                  className="custom-nav-btn custom-next-btn-thre rounded-circle d-flex align-items-center justify-content-center"
                 >
                   <BsChevronRight />
                 </button>
@@ -349,8 +349,8 @@ function Productstwo() {
             <Swiper
               modules={[Navigation, Autoplay]}
               navigation={{
-                prevEl: ".custom-prev-btn",
-                nextEl: ".custom-next-btn",
+                prevEl: ".custom-prev-btn-thre",
+                nextEl: ".custom-next-btn-thre",
               }}
               autoplay={{
                 delay: 3000,

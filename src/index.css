@@ -3,7 +3,7 @@
   --nav-bg: #15161d;
   --btn-dark: #1e1f29;
   --border-color: #e4e6eb;
-  --text-muted: #8d99ae;
+  --text-muted: #788292;
 }
 
 .top-nav-link {
@@ -238,4 +238,108 @@
 
 .sub-navbar {
   border-bottom-color: var(--text-muted) !important;
+}
+
+/* تنسيقات ال section one */
+
+.banner-card {
+  height: 240px;
+  background-color: #dee2e6;
+}
+
+.banner-img {
+  transition: transform 0.3s ease-in-out;
+}
+
+.banner-card:hover .banner-img {
+  transform: scale(1.1);
+}
+
+.banner-overlay {
+  background-color: rgba(221, 14, 38, 0.9) !important;
+  clip-path: polygon(0 0, 75% 0, 35% 100%, 0 100%);
+  z-index: 2;
+}
+
+.nav-link-custom {
+  color: var(--text-muted) !important;
+  transition: color 0.3s ease;
+}
+
+.custom-swiper-btn {
+  width: 32px;
+  height: 32px;
+  font-size: 12px;
+  background-color: transparent;
+  color: var(--main-red, #d10024);
+  border: 1px solid var(--main-red);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.custom-swiper-btn:hover {
+  background-color: var(--main-red);
+  color: #ffffff;
+}
+
+.product-card {
+  transition: border-color 0.3s ease;
+  z-index: 10 !important;
+}
+
+.product-card:hover {
+  border-color: var(--main-red) !important;
+  z-index: 20 !important;
+}
+
+.mySwiper .swiper-slide {
+  padding-bottom: 70px;
+}
+
+
+.product-add-to-cart {
+  top: 100%;
+  opacity: 0;
+  transform: translateY(-8px);
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: -10 !important;
+}
+
+.product-card:hover .product-add-to-cart {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0px);
+}
+
+.add-to-cart-btn {
+  background-color: var(--main-red) !important;
+  color: #ffffff !important;
+  border: 2px solid var(--main-red) !important;
+  width: 95%;
+  padding: 8px 16px;
+  gap: 18px !important;
+  font-size: 13px;
+  transition: all 0.3s ease !important;
+}
+
+.add-to-cart-btn .cart-icon {
+  opacity: 0;
+  max-width: 0;
+  margin-right: 0;
+  transform: scale(0);
+  transition: all 0.3s ease !important;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #ffffff !important;
+  color: var(--main-red) !important;
+  border-color: var(--main-red) !important;
+}
+
+.add-to-cart-btn:hover .cart-icon {
+  opacity: 1;
+  max-width: 20px;
+  margin-right: 12px; 
+  transform: scale(1);
 }

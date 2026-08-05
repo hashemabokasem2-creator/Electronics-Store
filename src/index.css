@@ -1,0 +1,241 @@
+:root {
+  --main-red: #d10024;
+  --nav-bg: #15161d;
+  --btn-dark: #1e1f29;
+  --border-color: #e4e6eb;
+  --text-muted: #8d99ae;
+}
+
+.top-nav-link {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.icon-red {
+  color: var(--main-red);
+}
+
+.top-nav-link:hover {
+  color: var(--main-red);
+  cursor: pointer;
+}
+
+/* نتسيقات ال nav الثانية */
+
+.main-navbar {
+  background-color: var(--nav-bg);
+  border-bottom: 3px solid var(--main-red);
+}
+
+.logo-text {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.dot-red {
+  color: var(--main-red);
+}
+
+.search-bar-container {
+  background-color: #ffffff;
+  border-radius: 40px;
+  overflow: hidden;
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.search-select {
+  background-color: transparent;
+  color: #333333;
+  font-size: 14px;
+  outline: none;
+  border: 2px solid transparent;
+  border-right: 1px solid var(--border-color) !important;
+  cursor: pointer;
+}
+
+.search-select:focus {
+  border: 2px solid #000000 !important;
+  border-radius: 40px 0 0 40px;
+}
+
+.search-select option:hover {
+  background-color: #0d6efd !important;
+  color: #ffffff !important;
+}
+
+.search-input {
+  outline: none;
+  font-size: 14px;
+  border: 2px solid transparent !important;
+}
+
+.search-input:focus {
+  border: 2px solid #000000 !important;
+  border-radius: 2px;
+}
+
+.search-btn {
+  background-color: var(--main-red);
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  transition: background-color 0.2s ease;
+}
+
+.search-btn:hover {
+  background-color: #a8001d;
+}
+
+.badge-count {
+  background-color: var(--main-red);
+  font-size: 10px;
+  padding: 4px 6px;
+}
+
+.action-text {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.cart-dropdown {
+  width: 300px;
+  z-index: 1000;
+  border: 1px solid var(--border-color);
+}
+
+.cart-products-container {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.empty-cart-icon {
+  font-size: 30px;
+  color: var(--text-muted);
+}
+
+.empty-cart-text {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.btn-dark-custom {
+  background-color: var(--btn-dark) !important;
+  color: #ffffff !important;
+  font-size: 13px;
+  border: none;
+}
+
+.btn-dark-custom:hover {
+  background-color: #2c2d3b !important;
+  color: #ffffff !important;
+}
+
+.btn-red-custom {
+  background-color: var(--main-red) !important;
+  color: #ffffff !important;
+  font-size: 13px;
+  border: none;
+}
+
+.btn-red-custom:hover {
+  background-color: #a8001d !important;
+  color: #ffffff !important;
+}
+
+.mobile-offcanvas {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 280px;
+  height: 100vh;
+  background-color: var(--nav-bg);
+  z-index: 1050;
+  transition: all 0.4s ease-in-out;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.mobile-offcanvas.show {
+  left: 0;
+}
+
+.offcanvas-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1040;
+}
+
+.offcanvas-link {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 15px;
+  transition: all 0.4s ease-in-out;
+}
+
+.offcanvas-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--main-red);
+  transition: all 0.3s ease-in-out;
+}
+
+.offcanvas-link.active {
+  color: var(--main-red);
+}
+
+.offcanvas-link.active::after {
+  width: 100%;
+}
+
+.nav-link-custom {
+  color: #333333;
+  position: relative;
+  transition: all 0.4s ease-in-out;
+}
+
+.nav-link-custom::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--main-red);
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-link-custom:not(.active):hover::after {
+  width: 100%;
+}
+
+.nav-link-custom:not(.active):hover {
+  color: var(--main-red) !important;
+}
+
+.nav-link-custom.active {
+  color: var(--main-red) !important;
+}
+
+.nav-link-custom.active::after {
+  width: 100%;
+  background-color: var(--main-red);
+}
+
+.sub-navbar {
+  border-bottom-color: var(--text-muted) !important;
+}

@@ -4,6 +4,8 @@
   --btn-dark: #1e1f29;
   --border-color: #e4e6eb;
   --text-muted: #788292;
+  --bg-light-grey: #eef2f5;
+  --main-red-hover: #b80020;
 }
 
 .top-nav-link {
@@ -87,7 +89,7 @@
 }
 
 .search-btn:hover {
-  background-color: #a8001d;
+  background-color: var(--main-red-hover);
 }
 
 .badge-count {
@@ -146,7 +148,7 @@
 }
 
 .btn-red-custom:hover {
-  background-color: #a8001d !important;
+  background-color: var(--main-red-hover) !important;
   color: #ffffff !important;
 }
 
@@ -376,4 +378,43 @@
   opacity: 1;
   visibility: visible;
   transform: translateX(-50%) translateY(0);
+}
+
+.hot-deal-section {
+  background-color: var(--bg-light-grey);
+}
+
+.timer-circle {
+  width: 65px;
+  height: 65px;
+  background-color: var(--main-red);
+}
+
+.timer-circle small {
+  font-size: 9px;
+  opacity: 0.85;
+}
+
+.shop-now-btn {
+  background-color: var(--main-red) !important;
+  transition: filter 0.3s ease !important;
+}
+
+.shop-now-btn:hover {
+  background-color: var(--main-red-hover) !important;
+  color: #ffffff !important;
+}
+
+.hot-deal-img {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hot-deal-img img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }

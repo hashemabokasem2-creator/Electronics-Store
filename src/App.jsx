@@ -4,6 +4,7 @@ import Navbartwo from "./Navbartwo.jsx";
 import Navbarthree from "./Navbarthree.jsx";
 import Cards from "./Cards.jsx";
 import Products from "./Products.jsx";
+import Timers from "./Timers.jsx";
 
 function App() {
   return (
@@ -12,6 +13,8 @@ function App() {
       <Navbartwo />
       <Navbarthree />
       <Cards />
+      <Products />
+      <Timers />
       <Products />
     </>
   );

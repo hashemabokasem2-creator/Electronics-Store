@@ -21,7 +21,7 @@ function Products() {
   const categoryTabs = ["Laptops", "Smartphones", "Cameras", "Accessories"];
   return (
     <>
-      <section className="container mt-5">
+      <section className="container mt-5 mb-5">
         <div className="row justify-content-center align-items-center g-3">
           <div className="col-12 col-md-5 text-center text-md-start">
             <h3

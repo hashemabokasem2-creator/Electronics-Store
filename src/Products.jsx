@@ -15,7 +15,7 @@ import imageone from "./assets/product01.png";
 import imagetwo from "./assets/product03.png";
 import imagethree from "./assets/product04.png";
 
-function Products() {
+function Products({ addToCart }) {
   const [activeTab, setActiveTab] = useState("Laptops");
 
   const categoryTabs = ["Laptops", "Smartphones", "Cameras", "Accessories"];
@@ -141,6 +141,14 @@ function Products() {
                   <div className="product-add-to-cart position-absolute start-0 end-0 p-3 bg-dark">
                     <button
                       type="button"
+                      onClick={() =>
+                        addToCart({
+                          id: 1,
+                          title: "PRODUCT NAME GOES HERE",
+                          price: 980.0,
+                          image: imageone,
+                        })
+                      }
                       className="add-to-cart-btn btn fw-bold rounded-pill mx-auto d-flex align-items-center justify-content-center gap-2"
                     >
                       <BsCart3 className="cart-icon" />
@@ -212,6 +220,14 @@ function Products() {
                   <div className="product-add-to-cart position-absolute start-0 end-0 p-3 bg-dark">
                     <button
                       type="button"
+                      onClick={() =>
+                        addToCart({
+                          id: 2,
+                          title: "PRODUCT NAME GOES HERE",
+                          price: 980.0,
+                          image: imagetwo,
+                        })
+                      }
                       className="add-to-cart-btn btn fw-bold rounded-pill mx-auto d-flex align-items-center justify-content-center gap-2"
                     >
                       <BsCart3 className="cart-icon" />
@@ -283,6 +299,14 @@ function Products() {
                   <div className="product-add-to-cart position-absolute start-0 end-0 p-3 bg-dark">
                     <button
                       type="button"
+                      onClick={() =>
+                        addToCart({
+                          id: 3,
+                          title: "PRODUCT NAME GOES HERE",
+                          price: 980.0,
+                          image: imagethree,
+                        })
+                      }
                       className="add-to-cart-btn btn fw-bold rounded-pill mx-auto d-flex align-items-center justify-content-center gap-2"
                     >
                       <BsCart3 className="cart-icon" />
@@ -349,6 +373,14 @@ function Products() {
                   <div className="product-add-to-cart position-absolute start-0 end-0 p-3 bg-dark">
                     <button
                       type="button"
+                      onClick={() =>
+                        addToCart({
+                          id: 4,
+                          title: "PRODUCT NAME GOES HERE",
+                          price: 980.0,
+                          image: imageone,
+                        })
+                      }
                       className="add-to-cart-btn btn fw-bold rounded-pill mx-auto d-flex align-items-center justify-content-center gap-2"
                     >
                       <BsCart3 className="cart-icon" />
@@ -415,6 +447,14 @@ function Products() {
                   <div className="product-add-to-cart position-absolute start-0 end-0 p-3 bg-dark">
                     <button
                       type="button"
+                      onClick={() =>
+                        addToCart({
+                          id: 5,
+                          title: "PRODUCT NAME GOES HERE",
+                          price: 980.0,
+                          image: imagetwo,
+                        })
+                      }
                       className="add-to-cart-btn btn fw-bold rounded-pill mx-auto d-flex align-items-center justify-content-center gap-2"
                     >
                       <BsCart3 className="cart-icon" />
@@ -481,6 +521,14 @@ function Products() {
                   <div className="product-add-to-cart position-absolute start-0 end-0 p-3 bg-dark">
                     <button
                       type="button"
+                      onClick={() =>
+                        addToCart({
+                          id: 6,
+                          title: "PRODUCT NAME GOES HERE",
+                          price: 980.0,
+                          image: imagethree,
+                        })
+                      }
                       className="add-to-cart-btn btn fw-bold rounded-pill mx-auto d-flex align-items-center justify-content-center gap-2"
                     >
                       <BsCart3 className="cart-icon" />

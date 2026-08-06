@@ -8,7 +8,7 @@ import {
   BsX,
 } from "react-icons/bs";
 
-function Navbartwo() {
+function Navbartwo({ cart, setCart }) {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeLink, setActiveLink] = useState("Home");
@@ -46,6 +46,20 @@ function Navbartwo() {
       document.removeEventListener("mousedown", handleClickOutside);
     };
   }, []);
+
+  const totalItemsCount = cart.reduce(
+    (total, item) => total + item.quantity,
+    0,
+  );
+
+  const subtotal = cart.reduce(
+    (total, item) => total + item.price * item.quantity,
+    0,
+  );
+
+  const removeFromCart = (id) => {
+    setCart((prevCart) => prevCart.filter((item) => item.id !== id));
+  };
 
   return (
     <>
@@ -99,7 +113,7 @@ function Navbartwo() {
                     <div className="icon-wrapper position-relative d-inline-block">
                       <BsCart3 className="fs-4 text-white" />
                       <span className="badge-count position-absolute top-0 start-100 translate-middle badge rounded-circle">
-                        0
+                        {totalItemsCount}
                       </span>
                     </div>
                     <div className="action-text text-white">Your Cart</div>
@@ -107,7 +121,7 @@ function Navbartwo() {
 
                   {isCartOpen && (
                     <div className="cart-dropdown position-absolute end-0 mt-3 p-3 bg-white shadow-lg rounded-1">
-                      <div
+                      {/* <div
                         id="cart-products-list"
                         className="cart-products-container d-flex flex-column align-items-center justify-content-center py-4"
                       >
@@ -115,14 +129,70 @@ function Navbartwo() {
                         <span className="empty-cart-text">
                           Your cart is currently empty
                         </span>
+                      </div> */}
+                      <div
+                        id="cart-products-list"
+                        className="cart-products-container py-2"
+                      >
+                        {cart.length === 0 ? (
+                          <div className="d-flex flex-column align-items-center justify-content-center py-4">
+                            <BsTrash className="empty-cart-icon mb-2" />
+                            <span className="empty-cart-text">
+                              Your cart is currently empty
+                            </span>
+                          </div>
+                        ) : (
+                          <div className="cart-items-list d-flex flex-column gap-3 max-height-cart overflow-auto">
+                            {cart.map((item) => (
+                              <div
+                                key={item.id}
+                                className="cart-item d-flex align-items-center justify-content-between border-bottom pb-2"
+                              >
+                                <img
+                                  src={item.image}
+                                  alt={item.title || item.name}
+                                  style={{
+                                    width: "50px",
+                                    height: "50px",
+                                    objectFit: "contain",
+                                  }}
+                                />
+                                <div className="item-details mx-2 flex-grow-1">
+                                  <h6
+                                    className="item-title mb-1 fw-bold fs-7 text-truncate"
+                                    style={{ maxWidth: "140px" }}
+                                  >
+                                    {item.title || item.name}
+                                  </h6>
+                                  <span className="item-price fs-7">
+                                    <span className="fw-bold me-2">
+                                      {item.quantity}x
+                                    </span>
+                                    <span className="text-primary fw-bold">
+                                      ${(item.price * item.quantity).toFixed(2)}
+                                    </span>
+                                  </span>
+                                </div>
+                                <button
+                                  type="button"
+                                  className="btn-close fs-7 shadow-none me-1"
+                                  aria-label="Close"
+                                  onClick={() => removeFromCart(item.id)}
+                                ></button>
+                              </div>
+                            ))}
+                          </div>
+                        )}
                       </div>
                       <div className="cart-summary border-top pt-3 mt-2">
                         <div className="d-flex justify-content-between align-items-center mb-1 text-muted fs-7">
-                          <span>0 Item(s) selected</span>
+                          <span>{cart.length} Item(s) selected</span>
                         </div>
                         <div className="d-flex justify-content-between align-items-center fw-bold mb-3">
                           <span>SUBTOTAL:</span>
-                          <span className="text-danger">$0.00</span>
+                          <span className="text-danger">
+                            ${subtotal.toFixed(2)}
+                          </span>
                         </div>
 
                         <div className="cart-buttons d-flex gap-2">

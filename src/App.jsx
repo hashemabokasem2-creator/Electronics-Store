@@ -11,9 +11,16 @@ import Footer from "./Footer.jsx";
 import { BsCheckCircleFill } from "react-icons/bs";
 
 function App() {
-  const [cart, setCart] = useState([]);
+  const [cart, setCart] = useState(() => {
+    const savedCart = localStorage.getItem("shopping_cart");
+    return savedCart ? JSON.parse(savedCart) : [];
+  });
   const [showToast, setShowToast] = useState(false);
   const [toastMessage, setToastMessage] = useState("");
+
+  React.useEffect(() => {
+    localStorage.setItem("shopping_cart", JSON.stringify(cart));
+  }, [cart]);
 
   const addToCart = (product) => {
     setCart((prevCart) => {

@@ -29,7 +29,6 @@ function App() {
         return [...prevCart, { ...product, quantity: 1 }];
       }
     });
-  // `Added "${product.title || product.name}" to cart!`
     setShowToast(false);
     setTimeout(() => {
       setToastMessage("Product added successfully.");

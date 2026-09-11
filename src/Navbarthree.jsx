@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import  { useState } from "react";
 
 function Navbarthree() {
   const [activeLink, setActiveLink] = useState("Home");

@@ -1,4 +1,3 @@
-import React from "react";
 import { BsArrowRightCircleFill } from "react-icons/bs";
 import imageone from "./assets/shop01.png";
 import imagetwo from "./assets/shop03.png";
